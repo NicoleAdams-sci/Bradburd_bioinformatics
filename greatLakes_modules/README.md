@@ -23,6 +23,14 @@ Contains: THREADS v0.2.1, ARG-Needle v1.0.3<br>
 <br>
 Links: [THREADS](https://palamaralab.github.io/software/threads/) | [ARG-Needle](https://palamaralab.github.io/software/argneedle/)<br>
 
+## argtest
+version: 1.13.3<br>
+to use: `module load argtest`<br>
+<br>
+*Read the help information!! Tere are multiple steps!*
+<br>
+Links: [argtest website](https://github.com/RILAB/argtest/tree/main)<br>
+
 ## ARGweaver
 version: 0.8.1<br>
 to use: `module load argweaver`<br>
