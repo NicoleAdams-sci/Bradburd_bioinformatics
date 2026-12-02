@@ -27,8 +27,7 @@ Links: [THREADS](https://palamaralab.github.io/software/threads/) | [ARG-Needle]
 version: 1.13.3<br>
 to use: `module load argtest`<br>
 <br>
-*Read the help information!! Tere are multiple steps!*
-<br>
+*Read the help information!! Tere are multiple steps!*<br>
 Links: [argtest website](https://github.com/RILAB/argtest/tree/main)<br>
 
 ## ARGweaver
